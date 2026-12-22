@@ -231,11 +231,13 @@ More in the [model card](docs/model_card.md).
 ## Citation
 
 ```bibtex
-@inproceedings{lee2027threelidars,
-  title     = {Three LiDARs, Twenty-Five Datasets: Cross-Source Generalization in Tree-Species Recognition},
-  author    = {Lee, Jae Joong and Benes, Bedrich},
-  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
-  year      = {2027}
+@InProceedings{Lee_2027_WACV,
+    author    = {Lee, Jae Joong and Benes, Bedrich},
+    title     = {Three LiDARs, Twenty-Five Datasets: Cross-Source Generalization in Tree-Species Recognition},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {6939-6948}
 }
 ```
 
